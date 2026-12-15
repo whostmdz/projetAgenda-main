@@ -98,10 +98,6 @@ public class TaskControler {
 
     @RequestMapping(value = "/{id}", method = RequestMethod.OPTIONS)
     public ResponseEntity<Void> optionsTache() {
-        return ResponseEntity.ok()
-            .allow(HttpMethod.GET, HttpMethod.PUT,
-                   HttpMethod.PATCH, HttpMethod.DELETE,
-                   HttpMethod.HEAD, HttpMethod.OPTIONS)
-            .build();
+        return ResponseEntity.ok().allow(HttpMethod.GET, HttpMethod.PUT,HttpMethod.PATCH, HttpMethod.DELETE,HttpMethod.HEAD, HttpMethod.OPTIONS).build();
     }
 }
